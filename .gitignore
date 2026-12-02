@@ -1,0 +1,8 @@
+# Raw duplicate backup (202 MB; deduplicated set is in 02_unique_originals/)
+01_originals/
+00_style_demo/
+creative_briefs_391.json
+image_collection_manifest.json
+image_collection_manifest.csv
+.DS_Store
+Thumbs.db
